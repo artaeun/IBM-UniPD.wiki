@@ -31,4 +31,4 @@
   - [PM - Project Managenent](/Dati/Studio/III_Anno/PM/README.md)
   - [SGEIA - Saperi di Genere ed Etica nell'Intelligenza Aetificiale](/Dati/Studio/III_Anno/SGEIA/README.md)
   - [STI - Storia della Tecnologia dell'Informazione](/Dati/Studio/III_Anno/STI/README.md)
-  - [TSB - Tecnologia e Strumentazione Biomedica](/Dati/Studio/III_Anno/TSB/README.md)## 
+  - [TSB - Tecnologia e Strumentazione Biomedica](/Dati/Studio/III_Anno/TSB/README.md)
