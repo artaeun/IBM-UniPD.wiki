@@ -1,15 +1,24 @@
-> Di seguito sono riportati tutti i corsi obbligatori e facoltativi di ingegneria biomedica; tali corsi sono presentati in **ordine alfabetico**.
+📚 In questa pagina trovi:
+- Tutti i corsi (obbligatori e opzionali) di Ingegneria Biomedica, ordinati per anno.
+- Link a libri consigliati, appunti, esercizi, quiz, prove d’esame e altro materiale utile.
+- I corsi sono elencati in **ordine alfabetico** all'interno di ciascun anno.
 
-[Lista con i contatti dei docenti](/Dati/Altro/contatti_insegnanti.md)
+🔽 **Vai direttamente al tuo anno:**
+- [🌱 1° Anno](#1-anno)
+- [🌳 2° Anno](#2-anno)
+- [🍂 3° Anno](#3-anno)
 
-## 1° Anno
+- [Lista con i contatti dei docenti](/Dati/Altro/contatti_insegnanti.md)
+---
+
+## 🌱 1° Anno
   - [ALG - Algebra Lineare e Geometria](/Dati/Studio/I_Anno/ALG/README.md)
   - [Analisi 1](/Dati/Studio/I_Anno/AM1/README.md)
   - [BFA - Biologia, Fisiologia e Anatomia](/Dati/Studio/I_Anno/BFA/README.md)
   - [FCB - Fondamenti di Chimica per la Bioingegneria](/Dati/Studio/I_Anno/FCB/README.md)
   - [Fisica 1](/Dati/Studio/I_Anno/F1/README.md)
 
-## 2° Anno
+## 🌳 2° Anno
   - [Biomateriali](/Dati/Studio/II_Anno/Biomateriali/README.md)
   - [EIP - Elementi di Informatica e Programmazione](/Dati/Studio/II_Anno/EIP/README.md)
   - [FAMP - Fondamenti di Analisi Matematica e Probabilità](/Dati/Studio/II_Anno/FAMP/README.md)
@@ -19,7 +28,7 @@
   - [S&S - Segnali e Sistemi](/Dati/Studio/II_Anno/S&S/README.md)
   - [Teoria dei circuiti](/Dati/Studio/II_Anno/TDC/README.md)
 
-## 3° Anno
+## 🍂 3° Anno
   - [BEM - Bioelettromagnetismo](/Dati/Studio/III_Anno/BEM/README.md)
   - [Biomeccanica](Dati/Studio/III_Anno/Biomeccanica/README.md)
   - [DF - Dinamica dei Fluidi per l'Ingegneria Biomedica](/Dati/Studio/III_Anno/DF/README.md)
