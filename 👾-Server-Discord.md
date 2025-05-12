@@ -1,4 +1,4 @@
-### :link: Link server
+### 🔗 Link server
 - **_Ingegneria Biomedica_** : [https://discord.com/invite/QvQ92GE](https://discord.com/invite/QvQ92GE)
     - Peer Review di FAMP: [https://discord.gg/Ujpge2Py](https://discord.gg/Ujpge2Py)
 - **_Bioingegneria_**: [https://discord.com/invite/GHa9tQe](https://discord.com/invite/GHa9tQe)
