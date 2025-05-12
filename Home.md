@@ -2,54 +2,31 @@
 Guide, date, testi, scadenze, tutto raccolto in un unica repository di informazioni, relativi al corso di ***Ingegneria Biomedica*** dell'*Università di Padova*, ordinamento del 2022 (*IN2374*, D.M. 270/2004).
 
 ## Informazioni e guide
-### Link utili
 
-- ***[📅 Calendario degli appelli](https://www.dei.unipd.it/esami)*** - per vedere data, ora e aula degli appelli, per tutti gli anni di Ingegneria Biomedica.
-- ***[👍 Punteggi Professori - Valutazione della didattica](https://opinionistudenti.didattica.unipd.it/it/public/opinione/2023/IN/IN2374/PD)*** - utili per avere un'idea su come insegna il/la docente, prima di decidere di seguire un suo corso. **In fondo alla pagina trovate i vari insegnamenti**.
-- ***[📆 Calendario Accademico](https://www.unipd.it/scadenze-calendario-accademico)*** - principali scadenze, vacanze, feste, date inizio sessioni, ecc.
-[Orari lezioni](https://agendastudentiunipd.easystaff.it/)
+### Guide utili
 
-### Guide e informazioni
-
-- *[🌱 1° Anno - 🎓 Il Vademecum di UniPd ](https://www.spgi.unipd.it/didattica/guida-rapida-studenti)- fa da guida rapida per UniPd* 
-- *[🌱 1° Anno - 📕 La “Contro Guida” di "Studenti Per"](http://controguida.udupadova.it/)* - dove studiare, cosa fare a Padova nel tempo libero, ecc.
+- [🌱 1° Anno - 🎓 *Il Vademecum di UniPD*](https://www.spgi.unipd.it/didattica/guida-rapida-studenti): guida rapida per studenti UniPD.
+- [🌱 1° Anno - 📕 *La “Contro Guida” di "Studenti Per"*](http://controguida.udupadova.it/): consigli su come studiare, vivere a Padova, tempo libero, ecc.
 <!-- - [🚧🌳 2° Anno 🚧]-->
-- *[🍂 3° Anno - Piano di studi, Curriculum, Classi](/Dati/Guide/Curriculum_e_Classi.md)*
-- *[🍂 3° Anno - Presentazioni Lauree Magistrali](https://www.dei.unipd.it/node/1653)*
-- *[🍂 3° Anno - Cose da sapere per **Laurearsi**](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=46)* - *come scrivo la mia tesi?*, *Quando mi laureo?*, *Come si calcola il voto finale?*
-- *[🍂 3° Anno - Come fare domanda di laurea](https://www.unipd.it/laurearsi)*
-- [ABC della ricerca](https://biblio.unipd.it/usa-le-biblioteche/laboratori-formazione/laboratorio-abc-ricerca) - un corso gratuito fornito dal sistema bibliotecario di ateneo (SBA) per poter gestire la bibliografia della tesi. È indicato principalmente per chi svolge una tesi bibliografica
+- [🍂 3° Anno - *Piano di studi, curriculum, classi*](/Dati/Guide/Curriculum_e_Classi.md)
+- [🍂 3° Anno - *Presentazioni Lauree Magistrali*](https://www.dei.unipd.it/node/1653)
+- [🍂 3° Anno - *Cose da sapere per laurearsi*](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=46): stesura della tesi, calcolo del voto finale, scadenze.
+- [🍂 3° Anno - Come fare domanda di laurea](https://www.unipd.it/laurearsi)
 
 ---
-## 👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria 2024-2026
+## Link e Contatti Utili UniPD e Corso
 
-[Lista rappresentantə](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale e nel file dell'"Elenco degli studenti eletti".
-
-Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniPd" o usando "nome.cognome@studenti.unipd.it" o verificando tramite Community Whatsapp.
-
-
-# Link e Contatti Utili UniPD e Corso
-
-## *Indice*:<!-- omit in toc -->
-- [Link e Contatti Utili UniPD e Corso](#link-e-contatti-utili-unipd-e-corso)
-  - [👾 Discord](#-discord)
-  - [🎓 Università e Corso](#-università-e-corso)
-  - [🎓📆 DIDATTICA](#-didattica)
-  - [🎓📲 Le App di UniPD](#-le-app-di-unipd)
-  - [🎓☎️ Contatti](#️-contatti)
-    - [Segreteria studenti UniPD del dipartimento di Ingegneria](#segreteria-studenti-unipd-del-dipartimento-di-ingegneria)
-    - [Servizi di Segreteria Didattica DEI](#servizi-di-segreteria-didattica-dei)
-    - [Commissione di coordinamento tirocini](#commissione-di-coordinamento-tirocini)
-    - [Ufficio Career Service](#ufficio-career-service)
-    - [Rappresentante degli Studenti di IBM](#rappresentante-degli-studenti-di-ibm)
-
-
----
-
-## 👾 Discord
-
-- Link al server Discord di IBM, da usare come invito: udupadova.it/discord/IngBiomedica o in alternativa https://discord.gg/QvQ92GE
-
+### *Indice*:<!-- omit in toc -->
+ - [🎓 Università e Corso](#-università-e-corso)
+ - [🎓📆 DIDATTICA](#-didattica)
+ - [🎓📲 Le App di UniPD](#-le-app-di-unipd)
+ - [🎓☎️ Contatti](#️-contatti)
+   - [Segreteria studenti UniPD del dipartimento di Ingegneria](#segreteria-studenti-unipd-del-dipartimento-di-ingegneria)
+   - [Servizi di Segreteria Didattica DEI](#servizi-di-segreteria-didattica-dei)
+   - [Commissione di coordinamento tirocini](#commissione-di-coordinamento-tirocini)
+   - [Ufficio Career Service](#ufficio-career-service)
+   - [Rappresentante degli Studenti di IBM](#rappresentante-degli-studenti-di-ibm)
+ - [👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria](#lista-rappresentanti-Biomedica/Bioingegneria)
 ---
 ## 🎓 Università e Corso
 
@@ -66,12 +43,15 @@ Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniP
 --- 
 
 ## 🎓📆 DIDATTICA
-
-- [Calendario Accademico](https://www.unipd.it/calendario-scadenze): Qui troverete anche le principali scadenze, le feste/sospensioni delle attività didattiche, date di inizio e fine sessioni d’esame
+- [👍 Punteggi Professori - Valutazione della didattica](https://opinionistudenti.didattica.unipd.it/it/public/opinione/2023/IN/IN2374/PD) - utili per avere un'idea su come insegna il/la docente, prima di decidere di seguire un suo corso. **In fondo alla pagina trovate i vari insegnamenti**.
+- [📅 Calendario degli appelli](https://www.dei.unipd.it/esami) - per vedere data, ora e aula degli appelli, per tutti gli anni di Ingegneria Biomedica.
+- [Calendario Accademico](https://www.unipd.it/calendario-scadenze): Qui troverete anche le principali scadenze, le feste/sospensioni delle attività didattiche, date di inizio e fine sessioni d’esame, ecc.
 - [Orari Lezioni Unipd, date appelli d’esame](http://tiny.cc/orariUnipd)
 - [Elenco poli Bibliotecari](http://bibliotecadigitale.cab.unipd.it/biblioteche/elenco-delle-biblioteche)
 - [Elenco aule studio](https://www.unipd.it/aule-studio)
 - [Pagina dei tirocini per il terzo anno](https://www.ingegneria.unipd.it/studenti-iscritti/stage-e-tirocini)
+- [ABC della ricerca](https://biblio.unipd.it/usa-le-biblioteche/laboratori-formazione/laboratorio-abc-ricerca) - un corso gratuito fornito dal sistema bibliotecario di ateneo (SBA) per poter gestire la bibliografia della tesi. È indicato principalmente per chi svolge una tesi bibliografica.
+
 
 --- 
 
@@ -132,3 +112,10 @@ Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniP
   - Sito: https://www.unipd.it/stage
   - Email: stage@unipd.it
   - Tel: [049 827 3075](tel:0498273075)
+
+---
+## 👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria
+
+[Lista rappresentantə](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale e nel file dell'"Elenco degli studenti eletti".
+
+Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniPd" o usando "nome.cognome@studenti.unipd.it" o verificando tramite Community Whatsapp.
