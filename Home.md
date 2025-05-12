@@ -12,7 +12,7 @@ Qua trovate il quadro generale delle attività formattive, syllabus/contenuto e 
 
 [**Anno 3 - Scheda del corso**](https://didattica.unipd.it/off/2022/LT/IN/IN2374)
 
-Se fuori corso, per ogni esame ancora da dare, guardare l'anno relativo a quel insegnamento.
+Se fuori corso, per ogni esame ancora da dare, guardare l'anno relativo a quell'insegnamento.
 
 
 
