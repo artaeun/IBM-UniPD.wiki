@@ -1,4 +1,3 @@
-Welcome to the IBM-UniPD wiki!
 # **Ingegneria Biomedica** - Università di Padova 
 <!--- <p align="right">
   <img src="https://github.com/artaeun/IBM-UniPD/blob/branch_modifiche_in_corso/Dati/.img/Logo_Universit%C3%A0_Padova.png" width="125" height="125" />
@@ -39,36 +38,11 @@ Se fuori corso, per ogni esame ancora da dare, guardare l'anno relativo a quel i
 - *[🍂 3° Anno - Presentazioni Lauree Magistrali](https://www.dei.unipd.it/node/1653)*
 - *[🍂 3° Anno - Cose da sapere per **Laurearsi**](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=46)* - *come scrivo la mia tesi?*, *Quando mi laureo?*, *Come si calcola il voto finale?*
 - *[🍂 3° Anno - Come fare domanda di laurea](https://www.unipd.it/laurearsi)*
+- [ABC della ricerca](https://biblio.unipd.it/usa-le-biblioteche/laboratori-formazione/laboratorio-abc-ricerca) - un corso gratuito fornito dal sistema bibliotecario di ateneo (SBA) per poter gestire la bibliografia della tesi. È indicato principalmente per chi svolge una tesi bibliografica
 
 ###  Salute Convenzionata UniPD
 - [💊 Assistenza sanitaria e psicologica gratuita per studenti](https://www.unipd.it/assistenza-sanitaria)
 - [🎐 Risorse e supporti per studentesse e studenti con disabilità o difficoltà di apprendimento](https://www.unipd.it/risorse-supporti-studenti-disabilita-difficolta-apprendimento) (anche per studenti con solo problemi di ansia/disturbi dell'umore/depressione documentati, anche in assenza di certificazioni)
-
-## Materiale di studio (libri, appunti, dispense, prove d'esame, quiz, ...)
-NB: si consiglia di aprire le cartelle in formato .zip da pc.
-- 1° Anno
-  - [Analisi 1](/Dati/Studio/I_Anno/AM1/README.md)
-  - [FCB - Fondamenti di Chimica per la Bioingegneria](/Dati/Studio/I_Anno/FCB/README.md)
-  - [Fisica 1](/Dati/Studio/I_Anno/Fisica1/README.md)
-  - [ALG - Algebra Lineare e Geometria](/Dati/Studio/I_Anno/ALG/README.md)
-  - [BFA - Biologia, Fisiologia e Anatomia](/Dati/Studio/I_Anno/BFA/README.md)
-- 2° Anno
-  - [Teoria dei circuiti](/Dati/Studio/II_Anno/TDC/README.md)
-  - [EIP - Elementi di Informatica e Programmazione](/Dati/Studio/II_Anno/EIP/README.md)
-  - [Fisica 2](/Dati/Studio/II_Anno/Fisica2)
-  - [FAMP - Fondamenti di Analisi Matematica e Probabilità](/Dati/Studio/I_Anno/FAMP)
-  - [Biomateriali](/Dati/Studio/II_Anno/Biomateriali)
-  - [S&S - Segnali e Sistemi](/Dati/Studio/II_Anno/S&S)
-  - [ISB - Ingegneria dei Sistemi Biologici](/Dati/Studio/II_Anno/ISB)
-- 3° Anno
-  - [Biomeccanica](Dati/Studio/III_Anno/Biomeccanica/README.md)
-  - [ESB - Elaborazione di Segnali Biomedici](/Dati/Studio/III_Anno/ESB/README.md)
-  - [FDA - Fondamenti di Automatica](/Dati/Studio/III_Anno/FDA/README.md)
-  - [MADB - Misure e Acquisizione di Dati Biomedici](/Dati/Studio/III_Anno/MADB)
-  - [InfoMed - Informatica Medica](/Dati/Studio/III_Anno/InfoMed/README.md)
-  - [TSB - Tecnologia e Strumentazione Biomedica](/Dati/Studio/III_Anno/TSB/README.md)
-  - [BEM - Bioelettromagnetismo](/Dati/Studio/III_Anno/BEM/README.md)
-  - [STI - Storia della Tecnologia dell'Informazione](/Dati/Studio/III_Anno/STI/README.md)
 ---
 
 ## 📱Discord 
@@ -84,11 +58,11 @@ NB: si consiglia di aprire le cartelle in formato .zip da pc.
 - *[Guida per il principiante (ufficiale)](https://support.discord.com/hc/it/articles/360045138571)*
 
 ---
-## 👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria 2022-2024
+## 👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria 2024-2026
 
 [Lista rappresentantə](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale, e nel file dell'"Elenco degli studenti eletti".
 
-Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniPd", o usando "nome.cognome@studenti.unipd.it", o verificando tramite Community Whatsapp
+Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniPd", o usando "nome.cognome@studenti.unipd.it", o verificando tramite Community Whatsapp.
 
 ## Credits
 
@@ -102,6 +76,3 @@ Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniP
 
 ##### *Il server Discord non vuole sostituirsi ai canali di comunicazioni già esistenti (Moodle, e-mail istituzionale) in alcun modo ed è gestito esclusivamente da studenti e/o rappresentati degli studenti di questo corso. UniPd e l'autore non si assumono nessuna responsabilità per il contenuto pubblicato qui. Le comunicazioni ai rappresentanti da parte degli utenti non costituiscono né garantiscono comunicazione di alcun genere a UniPd o agli organi affiliati. Il server e i suoi contenuti vengono messi a disposizione così come sono e non viene fornita alcuna garanzia per l’aggiornamento, la correttezza, la completezza o la qualità delle informazioni messe a disposizione.*
 
-
-
----
