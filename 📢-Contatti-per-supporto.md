@@ -1,5 +1,3 @@
-##  Contatti per supporto
-
 ### Alexandru Mihailescu
 
 Sentitevi liberi di contattarmi qualsiasi chiarimento, domande o anche supporto tecnico laddove ne abbiate bisogno.
