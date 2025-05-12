@@ -36,7 +36,7 @@ Se fuori corso, per ogni esame ancora da dare, guardare l'anno relativo a quell'
 ---
 ## 👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria 2024-2026
 
-[Lista rappresentantə](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale, e nel file dell'"Elenco degli studenti eletti".
+[Lista rappresentantə](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale e nel file dell'"Elenco degli studenti eletti".
 
-Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniPd", o usando "nome.cognome@studenti.unipd.it", o verificando tramite Community Whatsapp.
+Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniPd" o usando "nome.cognome@studenti.unipd.it" o verificando tramite Community Whatsapp.
 
