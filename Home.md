@@ -1,5 +1,5 @@
 # **Ingegneria Biomedica** - Università di Padova 
-Guide, date, testi, scadenze, tutto raccolto in un unica repository di informazioni, relativi al corso di ***Ingegneria Biomedica*** dell'*Università di Padova*, ordinamento del 2022 (*IN2374*, D.M. 270/2004).
+Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedica dell'Università degli studi di Padova! Questa repository raccoglie in modo ordinato e aggiornato tutte le informazioni utili per chi studia Ingegneria Biomedica all’Università di Padova (ordinamento 2022 – IN2374, D.M. 270/2004): scadenze, guide pratiche, strumenti, contatti, risorse didattiche e molto altro, tutto in un unico posto. 
 
 ## Informazioni e guide
 
@@ -39,7 +39,7 @@ Guide, date, testi, scadenze, tutto raccolto in un unica repository di informazi
 - [UniWeb](https://uniweb.unipd.it/) - il punto di riferimento per quanto riguarda l'iscrizione agli esami, il pagamento delle tasse, richiesta di borsa di studio e agevolazioni, ecc.
 - [Moodle E-learning](https://stem.elearning.unipd.it/) - Il punto di riferimento per quanto riguarda il materiale didattico.
 - [Il Vademecum di UniPD](https://www.spgi.unipd.it/corsi/guida-rapida-gli-studenti)
-- [Link per attivazione dell'account personale DEI](https://www.dei.unipd.it/nuovoaccount/), per uso dei laboratori e aule informatica nel Polo di ingegneria dell'Informazione per il 2° e 3° anno. 
+- [Link per l'attivazione dell'account personale DEI](https://www.dei.unipd.it/nuovoaccount/), per uso dei laboratori e aule informatica nel Polo di ingegneria dell'Informazione per il 2° e 3° anno. 
     > È un account che non c'entra niente con gli account per l'accesso all'aula Taliercio. <br> Viene usato anche per richiedere accesso ai cluster computazionali del DEI.
 
 --- 
@@ -49,10 +49,13 @@ Guide, date, testi, scadenze, tutto raccolto in un unica repository di informazi
 - [📅 Calendario degli appelli](https://www.dei.unipd.it/esami) - per vedere data, ora e aula degli appelli, per tutti gli anni di Ingegneria Biomedica.
 - [Calendario Accademico](https://www.unipd.it/calendario-scadenze): Qui troverete anche le principali scadenze, le feste/sospensioni delle attività didattiche, date di inizio e fine sessioni d’esame, ecc.
 - [Orari Lezioni Unipd, date appelli d’esame](http://tiny.cc/orariUnipd)
-- [Elenco poli Bibliotecari](http://bibliotecadigitale.cab.unipd.it/biblioteche/elenco-delle-biblioteche)
+- Sistema Bibliotecario di Ateneo (SBA):
+  - [Elenco poli Bibliotecari](http://bibliotecadigitale.cab.unipd.it/biblioteche/elenco-delle-biblioteche)
+  - [ABC della ricerca](https://biblio.unipd.it/usa-le-biblioteche/laboratori-formazione/laboratorio-abc-ricerca) - Laboratorio gratuito offerto dal Sistema Bibliotecario di Ateneo, pensato per insegnare come cercare fonti scientifiche affidabili, usare efficacemente i cataloghi online, citare correttamente e redigere una bibliografia. Ideale per chi sta preparando la tesi, specialmente se di tipo bibliografico.
+  - [Zotero](https://biblio.unipd.it/strumenti-di-ricerca/gestione-bibliografie/zotero) - Software gratuito per la gestione automatica delle citazioni e delle bibliografie. Permette di salvare, organizzare e inserire facilmente le fonti nei propri documenti Word o LaTeX. L'Università di Padova offre supporto e guide all’uso.
 - [Elenco aule studio](https://www.unipd.it/aule-studio)
 - [Pagina dei tirocini per il terzo anno](https://www.ingegneria.unipd.it/studenti-iscritti/stage-e-tirocini)
-- [ABC della ricerca](https://biblio.unipd.it/usa-le-biblioteche/laboratori-formazione/laboratorio-abc-ricerca) - un corso gratuito fornito dal sistema bibliotecario di ateneo (SBA) per poter gestire la bibliografia della tesi. È indicato principalmente per chi svolge una tesi bibliografica.
+
 --- 
 
 ## 🎓📲 Le App di UniPD
