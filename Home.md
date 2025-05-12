@@ -4,7 +4,7 @@ Guide, date, testi, scadenze, tutto raccolto in un unica repository di informazi
 
 ## 🎓*Scheda del corso* 
 
-Qua trovate il quadro generale delle attività formattive, syllabus/contenuto e modalità di esami dei singoli insegnamenti:
+Qua trovate il quadro generale delle attività formattive, syllabus/contenuto e modalità d'esame dei singoli insegnamenti:
 
 [**Anno 1 - Scheda del corso**](https://didattica.unipd.it/off/2024/LT/IN/IN2374)
 
@@ -13,9 +13,6 @@ Qua trovate il quadro generale delle attività formattive, syllabus/contenuto e 
 [**Anno 3 - Scheda del corso**](https://didattica.unipd.it/off/2022/LT/IN/IN2374)
 
 Se fuori corso, per ogni esame ancora da dare, guardare l'anno relativo a quell'insegnamento.
-
-
-
 
 ## *Informazioni e guide*
 ### Link utili
@@ -35,10 +32,6 @@ Se fuori corso, per ogni esame ancora da dare, guardare l'anno relativo a quell'
 - *[🍂 3° Anno - Cose da sapere per **Laurearsi**](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=46)* - *come scrivo la mia tesi?*, *Quando mi laureo?*, *Come si calcola il voto finale?*
 - *[🍂 3° Anno - Come fare domanda di laurea](https://www.unipd.it/laurearsi)*
 - [ABC della ricerca](https://biblio.unipd.it/usa-le-biblioteche/laboratori-formazione/laboratorio-abc-ricerca) - un corso gratuito fornito dal sistema bibliotecario di ateneo (SBA) per poter gestire la bibliografia della tesi. È indicato principalmente per chi svolge una tesi bibliografica
-
-###  Salute Convenzionata UniPD
-- [💊 Assistenza sanitaria e psicologica gratuita per studenti](https://www.unipd.it/assistenza-sanitaria)
-- [🎐 Risorse e supporti per studentesse e studenti con disabilità o difficoltà di apprendimento](https://www.unipd.it/risorse-supporti-studenti-disabilita-difficolta-apprendimento) (anche per studenti con solo problemi di ansia/disturbi dell'umore/depressione documentati, anche in assenza di certificazioni)
 
 ---
 ## 👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria 2024-2026
