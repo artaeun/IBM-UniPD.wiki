@@ -2,13 +2,14 @@
 - Tutti i corsi (obbligatori e opzionali) di Ingegneria Biomedica, ordinati per anno.
 - Link a libri consigliati, appunti, esercizi, quiz, prove d’esame e altro materiale utile.
 - I corsi sono elencati in **ordine alfabetico** all'interno di ciascun anno.
+- :e-mail: **Contatti docenti:** trova email nella [lista dei professori](/Dati/Altro/contatti_insegnanti.md).
+
 
 🔽 **Vai direttamente al tuo anno:**
 - [🌱 1° Anno](#1-anno)
 - [🌳 2° Anno](#2-anno)
 - [🍂 3° Anno](#3-anno)
 
-- [Lista con i contatti dei docenti](/Dati/Altro/contatti_insegnanti.md)
 ---
 
 ## 🌱 1° Anno
