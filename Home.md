@@ -11,22 +11,23 @@ Guide, date, testi, scadenze, tutto raccolto in un unica repository di informazi
 - [🍂 3° Anno - *Piano di studi, curriculum, classi*](/Dati/Guide/Curriculum_e_Classi.md)
 - [🍂 3° Anno - *Presentazioni Lauree Magistrali*](https://www.dei.unipd.it/node/1653)
 - [🍂 3° Anno - *Cose da sapere per laurearsi*](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=46): stesura della tesi, calcolo del voto finale, scadenze.
-- [🍂 3° Anno - Come fare domanda di laurea](https://www.unipd.it/laurearsi)
+- [🍂 3° Anno - *Come fare domanda di laurea*](https://www.unipd.it/laurearsi)
 
 ---
 ## Link e Contatti Utili UniPD e Corso
 
 ### *Indice*:<!-- omit in toc -->
  - [🎓 Università e Corso](#-università-e-corso)
- - [🎓📆 DIDATTICA](#-didattica)
- - [🎓📲 Le App di UniPD](#-le-app-di-unipd)
- - [🎓☎️ Contatti](#️-contatti)
+ - [📆 DIDATTICA](#-didattica)
+ - [📲 Le App di UniPD](#-le-app-di-unipd)
+ - [☎️ Contatti](#️-contatti)
    - [Segreteria studenti UniPD del dipartimento di Ingegneria](#segreteria-studenti-unipd-del-dipartimento-di-ingegneria)
    - [Servizi di Segreteria Didattica DEI](#servizi-di-segreteria-didattica-dei)
    - [Commissione di coordinamento tirocini](#commissione-di-coordinamento-tirocini)
    - [Ufficio Career Service](#ufficio-career-service)
    - [Rappresentante degli Studenti di IBM](#rappresentante-degli-studenti-di-ibm)
- - [👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria](#lista-rappresentanti-Biomedica/Bioingegneria)
+ - [👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria](#-lista-rappresentanti-biomedicabioingegneria)
+
 ---
 ## 🎓 Università e Corso
 
@@ -40,6 +41,7 @@ Guide, date, testi, scadenze, tutto raccolto in un unica repository di informazi
 - [Il Vademecum di UniPD](https://www.spgi.unipd.it/corsi/guida-rapida-gli-studenti)
 - [Link per attivazione dell'account personale DEI](https://www.dei.unipd.it/nuovoaccount/), per uso dei laboratori e aule informatica nel Polo di ingegneria dell'Informazione per il 2° e 3° anno. 
     > È un account che non c'entra niente con gli account per l'accesso all'aula Taliercio. <br> Viene usato anche per richiedere accesso ai cluster computazionali del DEI.
+
 --- 
 
 ## 🎓📆 DIDATTICA
@@ -51,8 +53,6 @@ Guide, date, testi, scadenze, tutto raccolto in un unica repository di informazi
 - [Elenco aule studio](https://www.unipd.it/aule-studio)
 - [Pagina dei tirocini per il terzo anno](https://www.ingegneria.unipd.it/studenti-iscritti/stage-e-tirocini)
 - [ABC della ricerca](https://biblio.unipd.it/usa-le-biblioteche/laboratori-formazione/laboratorio-abc-ricerca) - un corso gratuito fornito dal sistema bibliotecario di ateneo (SBA) per poter gestire la bibliografia della tesi. È indicato principalmente per chi svolge una tesi bibliografica.
-
-
 --- 
 
 ## 🎓📲 Le App di UniPD
@@ -114,6 +114,7 @@ Guide, date, testi, scadenze, tutto raccolto in un unica repository di informazi
   - Tel: [049 827 3075](tel:0498273075)
 
 ---
+
 ## 👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria
 
 [Lista rappresentantə](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale e nel file dell'"Elenco degli studenti eletti".
