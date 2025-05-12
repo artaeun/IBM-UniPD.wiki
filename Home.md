@@ -47,9 +47,3 @@ Se fuori corso, per ogni esame ancora da dare, guardare l'anno relativo a quel i
 
 Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniPd", o usando "nome.cognome@studenti.unipd.it", o verificando tramite Community Whatsapp.
 
-## Credits
-
-#### Il Server Discord nella sua interità e questa repository sono stati creati da Alexandru Mihailescu, con l'aiuto del rappresentante degli studenti della facoltà di Ingegneria Biomedica UniPD, Andrea Pasinato (2018-2020).
-
----
-
