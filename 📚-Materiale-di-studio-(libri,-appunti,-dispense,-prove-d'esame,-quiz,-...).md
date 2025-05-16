@@ -13,11 +13,11 @@
 ---
 
 ## 🌱 1° Anno
-  - [ALG - Algebra Lineare e Geometria](/Dati/Studio/I_Anno/ALG/README.md)
-  - [Analisi 1](/Dati/Studio/I_Anno/AM1/README.md)
-  - [BFA - Biologia, Fisiologia e Anatomia](/Dati/Studio/I_Anno/BFA/README.md)
-  - [FCB - Fondamenti di Chimica per la Bioingegneria](/Dati/Studio/I_Anno/FCB/README.md)
-  - [Fisica 1](/Dati/Studio/I_Anno/F1/README.md)
+  - [ALG - Algebra Lineare e Geometria](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/I_Anno/ALG)
+  - [AM1 - Analisi 1](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/I_Anno/AM1)
+  - [BFA - Biologia, Fisiologia e Anatomia](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/I_Anno/BFA)
+  - [F1 - Fisica 1](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/I_Anno/F1)
+  - [FCB - Fondamenti di Chimica per la Bioingegneria](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/I_Anno/FCB)
 
 ## 🌳 2° Anno
   - [Biomateriali](/Dati/Studio/II_Anno/Biomateriali/README.md)
@@ -30,17 +30,17 @@
   - [Teoria dei circuiti](/Dati/Studio/II_Anno/TDC/README.md)
 
 ## 🍂 3° Anno
-  - [BEM - Bioelettromagnetismo](/Dati/Studio/III_Anno/BEM/README.md)
-  - [Biomeccanica](Dati/Studio/III_Anno/Biomeccanica/README.md)
-  - [DF - Dinamica dei Fluidi per l'Ingegneria Biomedica](/Dati/Studio/III_Anno/DF/README.md)
-  - [ESB - Elaborazione di Segnali Biomedici](/Dati/Studio/III_Anno/ESB/README.md)
-  - [FDA - Fondamenti di Automatica](/Dati/Studio/III_Anno/FDA/README.md)
-  - [HMB - Human Movement Bioengineering](/Dati/Studio/III_Anno/HMB/README.md)
-  - [InfoMed - Informatica Medica](/Dati/Studio/III_Anno/InfoMed/README.md)
-  - [MADB - Misure e Acquisizione di Dati Biomedici](/Dati/Studio/III_Anno/MADB/README.md)
-  - [MEC-MAT - Meccanica dei Materiali](/Dati/Studio/III_Anno/MEC-MAT/README.md)
-  - [MPB - Meccanica Per Bioingegneria](/Dati/Studio/III_Anno/MPB/README.md)
-  - [PM - Project Managenent](/Dati/Studio/III_Anno/PM/README.md)
-  - [SGEIA - Saperi di Genere ed Etica nell'Intelligenza Aetificiale](/Dati/Studio/III_Anno/SGEIA/README.md)
-  - [STI - Storia della Tecnologia dell'Informazione](/Dati/Studio/III_Anno/STI/README.md)
-  - [TSB - Tecnologia e Strumentazione Biomedica](/Dati/Studio/III_Anno/TSB/README.md)
+  - [BEM - Bioelettromagnetismo](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/BEM)
+  - [Biomeccanica](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/Biomeccanica)
+  - [DF - Dinamica dei Fluidi per l'Ingegneria Biomedica](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/DF)
+  - [ESB - Elaborazione di Segnali Biomedici](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/ESB)
+  - [FDA - Fondamenti di Automatica](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/FDA)
+  - [HMB - Human Movement Bioengineering](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/HMB)
+  - [InfoMed - Informatica Medica](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/InfoMed)
+  - [MADB - Misure e Acquisizione di Dati Biomedici](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/MADB)
+  - [MEC-MAT - Meccanica dei Materiali](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/MEC-MAT)
+  - [MPB - Meccanica Per Bioingegneria](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/MPB)
+  - [PM - Project Managenent](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/PM)
+  - [SGEIA - Saperi di Genere ed Etica nell'Intelligenza Aetificiale](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/SGEIA)
+  - [STI - Storia della Tecnologia dell'Informazione](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/STI)
+  - [TSB - Tecnologia e Strumentazione Biomedica](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/TSB)
