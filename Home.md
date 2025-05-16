@@ -26,9 +26,8 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
    - [Commissione di coordinamento tirocini](#commissione-di-coordinamento-tirocini)
    - [Ufficio Career Service](#ufficio-career-service)
    - [Rappresentante degli Studenti di IBM](#rappresentante-degli-studenti-di-ibm)
- - [👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria](#-lista-rappresentanti-biomedicabioingegneria)
+ - [👩‍🎓 Lista rappresentanti Biomedica e Bioingegneria](#-lista-rappresentanti-biomedica-e-bioingegneria)
 
----
 ## 🎓 Università e Corso
 
 - Sono presenti TUTTI i link e le informazioni utili riguardo al Curriculum Generale e Applicativo e relativi corsi, crediti, docenti, prospetto tasse, syllabus, ecc.
@@ -42,9 +41,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
 - [Link per l'attivazione dell'account personale DEI](https://www.dei.unipd.it/nuovoaccount/), per uso dei laboratori e aule informatica nel Polo di ingegneria dell'Informazione per il 2° e 3° anno. 
     > È un account che non c'entra niente con gli account per l'accesso all'aula Taliercio. <br> Viene usato anche per richiedere accesso ai cluster computazionali del DEI.
 
---- 
-
-## 🎓📆 DIDATTICA
+## 📆 DIDATTICA
 - [👍 Punteggi Professori - Valutazione della didattica](https://opinionistudenti.didattica.unipd.it/it/public/opinione/2023/IN/IN2374/PD) - utili per avere un'idea su come insegna il/la docente, prima di decidere di seguire un suo corso. **In fondo alla pagina trovate i vari insegnamenti**.
 - [📅 Calendario degli appelli](https://www.dei.unipd.it/esami) - per vedere data, ora e aula degli appelli, per tutti gli anni di Ingegneria Biomedica.
 - [Calendario Accademico](https://www.unipd.it/calendario-scadenze): Qui troverete anche le principali scadenze, le feste/sospensioni delle attività didattiche, date di inizio e fine sessioni d’esame, ecc.
@@ -56,9 +53,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
 - [Elenco aule studio](https://www.unipd.it/aule-studio)
 - [Pagina dei tirocini per il terzo anno](https://www.ingegneria.unipd.it/studenti-iscritti/stage-e-tirocini)
 
---- 
-
-## 🎓📲 Le App di UniPD
+## 📲 Le App di UniPD
 
 - ***MyUniPD*** - App ufficiale di UniPD per interfacciarsi con UniWeb. Permette anche di registrarvi velocemente agli appelli, vedere il vostro libretto, ecc.
  
@@ -74,9 +69,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
   - [App Android](https://play.google.com/store/apps/details?id=com.moodle.moodlemobile)
   - [App iPhone](https://apps.apple.com/it/app/moodle/id633359593)
 
----
-
-## 🎓☎️ Contatti
+## ☎️ Contatti
 
 ### Segreteria studenti UniPD del dipartimento di Ingegneria
 
@@ -116,10 +109,8 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
   - Email: stage@unipd.it
   - Tel: [049 827 3075](tel:0498273075)
 
----
-
-## 👩‍🎓 Lista rappresentanti Biomedica/Bioingegneria
+## 👩‍🎓 Lista rappresentanti Biomedica e Bioingegneria
 
 [Lista rappresentantə](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale e nel file dell'"Elenco degli studenti eletti".
 
-Per contattarlə, consiglio o una ricerca su Internet includendo la parola "UniPd" o usando "nome.cognome@studenti.unipd.it" o verificando tramite Community Whatsapp.
+Per contattare, consiglio o una ricerca su Internet includendo la parola "UniPd" o usando "nome.cognome@studenti.unipd.it" o verificando tramite Community Whatsapp.
