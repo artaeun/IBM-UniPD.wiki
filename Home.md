@@ -47,6 +47,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
 - [📅 Calendario degli appelli](https://www.dei.unipd.it/esami) - per vedere data, ora e aula degli appelli, per tutti gli anni di Ingegneria Biomedica.
 - [Calendario Accademico](https://www.unipd.it/calendario-scadenze): Qui troverete anche le principali scadenze, le feste/sospensioni delle attività didattiche, date di inizio e fine sessioni d’esame, ecc.
 - [Orari Lezioni Unipd, date appelli d’esame](http://tiny.cc/orariUnipd)
+- [Appelli straordinari](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/appelliStraordinari.md)
 - Sistema Bibliotecario di Ateneo (SBA):
   - [Elenco poli Bibliotecari](http://bibliotecadigitale.cab.unipd.it/biblioteche/elenco-delle-biblioteche)
   - [ABC della ricerca](https://biblio.unipd.it/usa-le-biblioteche/laboratori-formazione/laboratorio-abc-ricerca) - Laboratorio gratuito offerto dal Sistema Bibliotecario di Ateneo, pensato per insegnare come cercare fonti scientifiche affidabili, usare efficacemente i cataloghi online, citare correttamente e redigere una bibliografia. Ideale per chi sta preparando la tesi, specialmente se di tipo bibliografico.
