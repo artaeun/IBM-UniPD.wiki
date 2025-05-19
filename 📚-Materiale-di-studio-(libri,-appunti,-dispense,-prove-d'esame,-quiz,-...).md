@@ -20,14 +20,14 @@
   - [FCB - Fondamenti di Chimica per la Bioingegneria](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/I_Anno/FCB/README.md)
 
 ## 🌳 2° Anno
-  - [Biomateriali](/Dati/Studio/II_Anno/Biomateriali/README.md)
-  - [EIP - Elementi di Informatica e Programmazione](/Dati/Studio/II_Anno/EIP/README.md)
-  - [FAMP - Fondamenti di Analisi Matematica e Probabilità](/Dati/Studio/II_Anno/FAMP/README.md)
-  - [FDE - Fondamenti di Elettronica](/Dati/Studio/II_Anno/FDE/README.md)
-  - [Fisica 2](/Dati/Studio/II_Anno/F2/README.md)
-  - [ISB - Ingegneria dei Sistemi Biologici](/Dati/Studio/II_Anno/ISB/README.md)
-  - [S&S - Segnali e Sistemi](/Dati/Studio/II_Anno/S&S/README.md)
-  - [Teoria dei circuiti](/Dati/Studio/II_Anno/TDC/README.md)
+  - [Biomateriali](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/II_Anno/Biomateriali/README.md)
+  - [EIP - Elementi di Informatica e Programmazione](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/II_Anno/EIP/README.md)
+  - [FAMP - Fondamenti di Analisi Matematica e Probabilità](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/II_Anno/FAMP/README.md)
+  - [FDE - Fondamenti di Elettronica](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/II_Anno/FDE/README.md)
+  - [Fisica 2](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/II_Anno/F2/README.md)
+  - [ISB - Ingegneria dei Sistemi Biologici](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/II_Anno/ISB/README.md)
+  - [S&S - Segnali e Sistemi](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/II_Anno/S&S/README.md)
+  - [Teoria dei circuiti](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/II_Anno/TDC/README.md)
 
 ## 🍂 3° Anno
   - [BEM - Bioelettromagnetismo](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/BEM/README.md)
