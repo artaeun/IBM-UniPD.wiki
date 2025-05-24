@@ -7,8 +7,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
 
 - [🌱 1° Anno - 👋 *Benvenute matricole!*](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/benvenutoMatricole.md)
 - [🌱 1° Anno - 🎓 *Il Vademecum di UniPD*](https://www.spgi.unipd.it/didattica/guida-rapida-studenti): guida rapida per studenti UniPD.
-- [🌱 1° Anno - 📕 *La “Contro Guida” di "Studenti Per"*](http://controguida.udupadova.it/): consigli su come studiare, vivere a Padova, tempo libero, ecc.
-<!-- - [🚧🌳 2° Anno 🚧]-->
+- [🌱 1° Anno - 📕 *La “Contro Guida” di "Studenti Per"*](http://controguida.udupadova.it/): consigli su come studiare, vivere a Padova, tempo libero, ecc. 
 - [🍂 3° Anno - *Curriculum, classi, piano di studi*](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/Curriculum_e_Classi.md)
 - [🍂 3° Anno - *Presentazioni Lauree Magistrali*](https://www.dei.unipd.it/node/1653)
 - [🍂 3° Anno - *Cose da sapere per laurearsi*](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=46): stesura della tesi, calcolo del voto finale, scadenze.
