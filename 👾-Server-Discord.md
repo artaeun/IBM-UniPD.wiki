@@ -7,5 +7,4 @@
 
 ###  🤝 Regole
 - *[Regole del server Discord](/Dati/Altro/regole_Discord.md)*
-- ***[Guida all'utilizzo di Discord](http://tiny.cc/guidaDiscord)*** (da leggere da PC o Tablet)
 - *[Guida per il principiante (ufficiale)](https://support.discord.com/hc/it/articles/360045138571)*
