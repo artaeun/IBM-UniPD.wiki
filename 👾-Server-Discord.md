@@ -6,5 +6,5 @@
 - **_Tutti gli altri server / Hub UniPD_**: [https://discord.gg/dtaThyfrDA](https://discord.gg/dtaThyfrDA)
 
 ###  🤝 Regole
-- *[Regole del server Discord](/Dati/Altro/regole_Discord.md)*
+- *[Regole del server Discord](https://github.com/artaeun/IBM-UniPD/blob/master/Dati/Altro/regole_Discord.md)*
 - *[Guida per il principiante (ufficiale)](https://support.discord.com/hc/it/articles/360045138571)*
