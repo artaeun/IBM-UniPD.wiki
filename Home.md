@@ -6,7 +6,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
 ### Guide utili
 
 - [🌱 1° Anno - 👋 *Benvenute matricole!*](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/benvenutoMatricole.md)
-- [🌱 1° Anno - 🎓 *Il Vademecum di UniPD*](https://www.spgi.unipd.it/didattica/guida-rapida-studenti): guida rapida per studenti UniPD.
+- [🌱 1° Anno - 🎓 *Il Vademecum di UniPD*](https://www.spgi.unipd.it/didattica/guida-rapida-studenti): guida rapida per studentə UniPD.
 - [🌱 1° Anno - 📕 *La “Contro Guida” di "Studenti Per"*](http://controguida.udupadova.it/): consigli su come studiare, vivere a Padova, tempo libero, ecc. 
 - [🍂 3° Anno - *Curriculum, classi, piano di studi*](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/Curriculum_e_Classi.md)
 - [🍂 3° Anno - *Presentazioni Lauree Magistrali*](https://www.dei.unipd.it/node/1653)
@@ -38,7 +38,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
 - [UniWeb](https://uniweb.unipd.it/) - il punto di riferimento per quanto riguarda l'iscrizione agli esami, il pagamento delle tasse, richiesta di borsa di studio e agevolazioni, ecc.
 - [Moodle E-learning](https://stem.elearning.unipd.it/) - Il punto di riferimento per quanto riguarda il materiale didattico.
 - [Il Vademecum di UniPD](https://www.spgi.unipd.it/corsi/guida-rapida-gli-studenti)
-- [Link per l'attivazione dell'account personale DEI](https://www.dei.unipd.it/nuovoaccount/), per uso dei laboratori e aule informatica nel Polo di ingegneria dell'Informazione per il 2° e 3° anno. 
+- [Link per l'attivazione dell'account personale DEI](https://www.dei.unipd.it/nuovoaccount/), per uso dei laboratori e aule informatica nel Polo di Ingegneria dell'Informazione per il 2° e 3° anno. 
     > È un account che non c'entra niente con gli account per l'accesso all'aula Taliercio. <br> Viene usato anche per richiedere accesso ai cluster computazionali del DEI.
 
 ## 📆 DIDATTICA
@@ -49,8 +49,6 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
 - [Appelli straordinari](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/appelliStraordinari.md)
 - Sistema Bibliotecario di Ateneo (SBA):
   - [Elenco poli Bibliotecari](http://bibliotecadigitale.cab.unipd.it/biblioteche/elenco-delle-biblioteche)
-  - [ABC della ricerca](https://biblio.unipd.it/usa-le-biblioteche/laboratori-formazione/laboratorio-abc-ricerca) - Laboratorio gratuito offerto dal Sistema Bibliotecario di Ateneo, pensato per insegnare come cercare fonti scientifiche affidabili, usare efficacemente i cataloghi online, citare correttamente e redigere una bibliografia. Ideale per chi sta preparando la tesi, specialmente se di tipo bibliografico.
-  - [Zotero](https://biblio.unipd.it/strumenti-di-ricerca/gestione-bibliografie/zotero) - Software gratuito per la gestione automatica delle citazioni e delle bibliografie. Permette di salvare, organizzare e inserire facilmente le fonti nei propri documenti Word o LaTeX. L'Università di Padova offre supporto e guide all’uso.
 - [Elenco aule studio](https://www.unipd.it/aule-studio)
 - [Pagina dei tirocini per il terzo anno](https://www.ingegneria.unipd.it/studenti-iscritti/stage-e-tirocini)
 
@@ -110,7 +108,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
   - Email: stage@unipd.it
   - Tel: [049 827 3075](tel:0498273075)
 
-## 👩‍🎓 Lista rappresentanti Biomedica e Bioingegneria
+## 👩‍🎓 Lista rappresentantə Biomedica e Bioingegneria
 
 [Lista rappresentantə](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale e nel file dell'"Elenco degli studenti eletti".
 
