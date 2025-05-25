@@ -108,8 +108,8 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
   - Email: stage@unipd.it
   - Tel: [049 827 3075](tel:0498273075)
 
-## 👩‍🎓 Lista rappresentantə Biomedica e Bioingegneria
+## 👩‍🎓 Lista rappresentanti Biomedica e Bioingegneria
 
-[Lista rappresentantə](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale e nel file dell'"Elenco degli studenti eletti".
+[Lista rappresentanti](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale e nel file dell'"Elenco degli studenti eletti".
 
 Per contattare, consiglio o una ricerca su Internet includendo la parola "UniPd" o usando "nome.cognome@studenti.unipd.it" o verificando tramite Community Whatsapp.
