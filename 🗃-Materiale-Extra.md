@@ -17,6 +17,7 @@ Esssendo iscrittə all'Università degli studi di Padova e possedendo un indiriz
 ## 📦 Varie
 - [📰 Il Bo Live, il giornale ufficiale di UniPD](https://ilbolive.unipd.it/it)
 - [📻 RadioBue, la webRadio di UniPD](https://www.radiobue.it/la-diretta/)
-- [Bot telegram di UniPD](https://telegram.me/unipdbot), comodossimo su molti fronti.
+- [💬 Bot telegram di UniPD](https://t.me/unipdbot), comodossimo su molti fronti
+- [🆘 Gruppo telegram "SOS UniPD"](https://t.me/sosunipd), per aiutare a sopravvivere all'Università di Padova
 
 
