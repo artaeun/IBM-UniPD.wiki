@@ -15,6 +15,7 @@ Esssendo iscrittə all'Università degli studi di Padova e possedendo un indiriz
 - [Informazioni sulle modalità di accesso ai ristoranti universitari, lista mense e apertura](https://www.esu.pd.it/ristorazione/)
 
 ## 📦 Varie
+- [📰 Il Bo Live, il giornale ufficiale di UniPD](https://ilbolive.unipd.it/it)
 - [📻 RadioBue, la webRadio di UniPD](https://www.radiobue.it/la-diretta/)
 - [Bot telegram di UniPD](https://telegram.me/unipdbot), comodossimo su molti fronti.
 
