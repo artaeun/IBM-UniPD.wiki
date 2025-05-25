@@ -6,4 +6,4 @@
 * [🗃 Materiale Extra](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%97%83-Materiale-Extra)
 * [🩺 Salute e supporto](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%A9%BA-Salute-e-Supporto)
 * [👾 Server Discord](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%91%BE-Server-Discord)
-* [📢 Contatti](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%A2-Contatti-per-supporto)
+* [📢 Contatti](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%A2-Contatti-per-assistenza)
