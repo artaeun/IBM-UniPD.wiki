@@ -10,6 +10,6 @@ Queste risorse possono fare la differenza: non esitare a usarle o a condividerle
   - [SAP - Servizi aiuto psicologico](https://www.unipd.it/servizi-aiuto-psicologico)
   - [Test HIV e MTS gratuiti e anonimi](https://www.tralaltro.it/salutemts/)
 
-##  🎐 Inclusione e disabilità
+## 🎐 Inclusione e disabilità
   - [Pagina di riferimento del Sito di Ateneo](http://www.unipd.it/inclusione) 
   - [🎐 Risorse e supporti per studentesse e studenti con disabilità o difficoltà di apprendimento](https://www.unipd.it/risorse-supporti-studenti-disabilita-difficolta-apprendimento) (anche per studentə con solo problemi di ansia/disturbi dell'umore/depressione documentati, anche in assenza di certificazioni)
