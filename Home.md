@@ -48,7 +48,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
 - [Appelli straordinari](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/appelliStraordinari.md)
 - Sistema Bibliotecario di Ateneo (SBA):
   - [Elenco poli Bibliotecari](http://bibliotecadigitale.cab.unipd.it/biblioteche/elenco-delle-biblioteche)
-- [Elenco aule studio](https://www.unipd.it/aule-studio)
+- [Elenco aule studio](https://agendastudentiunipd.easystaff.it/index.php?form-type=aulestudio&view=aulestudio&include=aulestudio&_lang=it&sede=all#)
 - [Pagina dei tirocini per il terzo anno](https://www.ingegneria.unipd.it/studenti-iscritti/stage-e-tirocini)
 
 ## 📲 Le App di UniPD
@@ -109,6 +109,4 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
 
 ## 👩‍🎓 Lista rappresentanti Biomedica e Bioingegneria
 
-[Lista rappresentanti](https://www.unipd.it/elezioni-comitato-sport-cda-azienda-regionale-diritto-studio) - Guardate sotto il biennio attuale e nel file dell'"Elenco degli studenti eletti".
-
-Per contattare, consiglio o una ricerca su Internet includendo la parola "UniPd" o usando "nome.cognome@studenti.unipd.it" o verificando tramite Community Whatsapp.
+[Lista rappresentanti](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=57): per contattare, consiglio o una ricerca su Internet includendo la parola "UniPd" o usando "nome.cognome@studenti.unipd.it" o verificando tramite Community Whatsapp.
