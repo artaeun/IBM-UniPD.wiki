@@ -37,7 +37,6 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
   > Se fuori corso, per ogni esame ancora da dare, guardare l'anno relativo a quell'insegnamento.
 - [UniWeb](https://uniweb.unipd.it/) - il punto di riferimento per quanto riguarda l'iscrizione agli esami, il pagamento delle tasse, richiesta di borsa di studio e agevolazioni, ecc.
 - [Moodle E-learning](https://stem.elearning.unipd.it/) - Il punto di riferimento per quanto riguarda il materiale didattico.
-- [Il Vademecum di UniPD](https://www.spgi.unipd.it/corsi/guida-rapida-gli-studenti)
 - [Link per l'attivazione dell'account personale DEI](https://www.dei.unipd.it/nuovoaccount/), per uso dei laboratori e aule informatica nel Polo di Ingegneria dell'Informazione per il 2° e 3° anno. 
     > È un account che non c'entra niente con gli account per l'accesso all'aula Taliercio. <br> Viene usato anche per richiedere accesso ai cluster computazionali del DEI.
 
