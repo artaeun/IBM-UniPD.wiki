@@ -1,6 +1,6 @@
 ### 🔗 Link server
 - **_Ingegneria Biomedica_** : [https://discord.com/invite/QvQ92GE](https://discord.com/invite/QvQ92GE)
-    - Peer Review di FAMP: [https://discord.gg/Ujpge2Py](https://discord.gg/Ujpge2Py)
+    - Peer Review di FAMP: [https://discord.gg/epTDurhxGv](https://discord.gg/epTDurhxGv)
 - **_Bioingegneria_**: [https://discord.com/invite/GHa9tQe](https://discord.com/invite/GHa9tQe)
 
 - **_Tutti gli altri server / Hub UniPD_**: [https://discord.gg/dtaThyfrDA](https://discord.gg/dtaThyfrDA)
