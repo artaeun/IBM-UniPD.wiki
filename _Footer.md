@@ -1,6 +1,6 @@
 ## Credits
 
-Il Server Discord nella sua interità e questa repository sono stati creati da Alexandru Mihailescu, con l'aiuto del rappresentante degli studenti della facoltà di Ingegneria Biomedica UniPD, Andrea Pasinato (2018-2020).
+Questa repository e il server Discord nella sua interità sono stati creati da Alexandru Mihailescu, con l'aiuto del rappresentante degli studenti della facoltà di Ingegneria Biomedica UniPD, Andrea Pasinato (2018-2020). La raccolta, la sistemazione del materiale e la creazione della Wiki sono state curate da Mattia Campagnolo.
 
 
 ## Disclaimer
