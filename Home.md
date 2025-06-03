@@ -50,6 +50,7 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
   - [Elenco poli Bibliotecari](http://bibliotecadigitale.cab.unipd.it/biblioteche/elenco-delle-biblioteche)
 - [Elenco aule studio](https://agendastudentiunipd.easystaff.it/index.php?form-type=aulestudio&view=aulestudio&include=aulestudio&_lang=it&sede=all#)
 - [Pagina dei tirocini per il terzo anno](https://www.ingegneria.unipd.it/studenti-iscritti/stage-e-tirocini)
+- [⛰ Corsi estivi a Bressanone](https://www.unipd.it/corsi-estivi-bressanone): un'esperienza estiva di due settimane a Bressanone (Bz) in cui poter riseguire in maniera intensiva al massimo due corsi, che di fatto corrisponde ad avere ad un appello extra.
 
 ## 📲 Le App di UniPD
 
