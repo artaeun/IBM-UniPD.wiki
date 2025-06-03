@@ -25,7 +25,6 @@ Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedi
    - [Servizi di Segreteria Didattica DEI](#servizi-di-segreteria-didattica-dei)
    - [Commissione di coordinamento tirocini](#commissione-di-coordinamento-tirocini)
    - [Ufficio Career Service](#ufficio-career-service)
-   - [Rappresentante degli Studenti di IBM](#rappresentante-degli-studenti-di-ibm)
  - [👩‍🎓 Lista rappresentanti Biomedica e Bioingegneria](#-lista-rappresentanti-biomedica-e-bioingegneria)
 
 ## 🎓 Università e Corso
