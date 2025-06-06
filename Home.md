@@ -1,7 +1,7 @@
 # **Ingegneria Biomedica** - Università di Padova 
 Benvenutə nella guida non ufficiale creata dagli studenti di Ingegneria Biomedica dell'Università degli studi di Padova! Questa repository raccoglie in modo ordinato e aggiornato tutte le informazioni utili per chi studia Ingegneria Biomedica all’Università di Padova (ordinamento 2022 – IN2374, D.M. 270/2004): scadenze, guide pratiche, strumenti, contatti, risorse didattiche e molto altro, tutto in un unico posto. 
 
-Questa guida è collegata al [server Discord](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%91%BE-Server-Discord) (su cui trovate altro materiale in aggiunta a quello trovato qui).
+Questa guida è collegata ai[server Discord] non ufficiali di Biomedica(https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%91%BE-Server-Discord) (su cui trovate altro materiale in aggiunta a quello trovato qui).
 
 ## Informazioni e guide
 
