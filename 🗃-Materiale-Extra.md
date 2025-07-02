@@ -1,3 +1,14 @@
+## Indice di navigazione delle pagine per visualizzazione via telefono
+* [Homepage IBM](https://github.com/artaeun/IBM-UniPD/wiki)
+* [📚 Materiale per lo studio](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%9A-Materiale-di-studio-(libri,-appunti,-dispense,-prove-d'esame,-quiz,-...))
+* [📜 Prova finale](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%9C-Prova-Finale)
+* [🗃 Materiale Extra](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%97%83-Materiale-Extra)
+* [🩺 Salute e supporto](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%A9%BA-Salute-e-Supporto)
+* [👾 Server Discord](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%91%BE-Server-Discord)
+* [📢 Contatti](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%A2-Contatti-per-assistenza)
+
+---
+
 ## 🖥 Convenzioni software
 Esssendo iscrittə all'Università degli studi di Padova e possedendo un indirizzo e-mail di ateneo, si ha diritto ad una serie di convenzioni stipulate con vari servizi.  
   - [Canva](https://elearning.unipd.it/dlm/course/view.php?id=1690&section=7): Unipd ha acquisito il software Canva for Campus, con il quale il personale, studentesse e studenti Unipd possono:
