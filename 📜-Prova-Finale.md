@@ -1,5 +1,16 @@
 In questa pagina vengono riportate alcune informazioni utili per la stesura della tesi, specialmente se si desiderasse scriverla in Latex.
 
+## Indice di navigazione delle pagine per visualizzazione via telefono
+* [Homepage IBM](https://github.com/artaeun/IBM-UniPD/wiki)
+* [📚 Materiale per lo studio](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%9A-Materiale-di-studio-(libri,-appunti,-dispense,-prove-d'esame,-quiz,-...))
+* [📜 Prova finale](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%9C-Prova-Finale)
+* [🗃 Materiale Extra](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%97%83-Materiale-Extra)
+* [🩺 Salute e supporto](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%A9%BA-Salute-e-Supporto)
+* [👾 Server Discord](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%91%BE-Server-Discord)
+* [📢 Contatti](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%A2-Contatti-per-assistenza)
+
+---
+
 * [Pagina Moodle del dipartimeto](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=46) con tutte le indicazioni sulla stesura.
 * [Template Overleaf](https://www.overleaf.com/latex/templates/template-tesi-unipd-dei/dqwqrnbyyssj) per la tesi di laurea.
   > Tramite l'account personale del DEI è possibile usufruire di servizi premium di Overleaf come il track change; per farlo, accedere al [seguente link](http://overleaf.dei.unipd.it/) inserendo il nome utente.
