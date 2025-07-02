@@ -1,4 +1,4 @@
-## Indice di navigazione delle pagine per visualizzazione via telefono
+## Indice di navigazione delle pagine per visualizzazione da telefono
 * [Homepage IBM](https://github.com/artaeun/IBM-UniPD/wiki)
 * [📚 Materiale per lo studio](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%9A-Materiale-di-studio-(libri,-appunti,-dispense,-prove-d'esame,-quiz,-...))
 * [📜 Prova finale](https://github.com/artaeun/IBM-UniPD/wiki/%F0%9F%93%9C-Prova-Finale)
