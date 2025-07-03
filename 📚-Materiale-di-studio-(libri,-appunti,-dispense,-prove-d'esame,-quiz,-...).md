@@ -50,7 +50,7 @@
   - [InfoMed - Informatica Medica](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/InfoMed/README.md)
   - [MADB - Misure e Acquisizione di Dati Biomedici](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/MADB/README.md)
   - [MEC-MAT - Meccanica dei Materiali](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/MEC-MAT/README.md)
-  - [MpB - Meccanica Per Bioingegneria](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/MPB/README.md)
+  - [MpB - Meccanica per Bioingegneria](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/MPB/README.md)
   - [PM - Project Managenent](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/PM/README.md)
   - [SGEIA - Saperi di Genere ed Etica nell'Intelligenza Aetificiale](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/SGEIA/README.md)
   - [STI - Storia della Tecnologia dell'Informazione](https://github.com/artaeun/IBM-UniPD/tree/master/Dati/Studio/III_Anno/STI/README.md)
