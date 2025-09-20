@@ -38,7 +38,7 @@ Questa guida è collegata ai [server Discord](https://github.com/artaeun/IBM-Uni
    - [Servizi di Segreteria Didattica DEI](#servizi-di-segreteria-didattica-dei)
    - [Commissione di coordinamento tirocini](#commissione-di-coordinamento-tirocini)
    - [Ufficio Career Service](#ufficio-career-service)
- - [👩‍🎓 Lista rappresentanti Biomedica e Bioingegneria](#lista-rappresentanti-biomedica-e-bioingegneria)
+ - [👩‍🎓 Lista rappresentanti Biomedica e Bioingegneria](#-lista-rappresentanti-biomedica-e-bioingegneria)
 
 ## 🎓 Università e Corso
 
