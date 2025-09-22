@@ -43,7 +43,7 @@ Questa guida è collegata ai [server Discord](https://github.com/artaeun/IBM-Uni
 ## 🎓 Università e Corso
 
 - Sono presenti TUTTI i link e le informazioni utili riguardo al Curriculum Generale e Applicativo e relativi corsi, crediti, docenti, prospetto tasse, syllabus, ecc.
-  - [**Anno 1 - Scheda del corso**](https://didattica.unipd.it/off/2025/LT/IN/IN2374)
+  - [**Anno 1 - Scheda del corso**](https://didattica.unipd.it/off/2025/LT/IN/IN2914)
   - [**Anno 2 - Scheda del corso**](https://didattica.unipd.it/off/2024/LT/IN/IN2374)
   - [**Anno 3 - Scheda del corso**](https://didattica.unipd.it/off/2023/LT/IN/IN2374)
   > Se fuori corso, per ogni esame ancora da dare, guardare l'anno relativo a quell'insegnamento.
