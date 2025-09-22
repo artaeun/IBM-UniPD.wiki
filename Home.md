@@ -29,7 +29,7 @@ Questa guida è collegata ai [server Discord](https://github.com/artaeun/IBM-Uni
 ---
 ## Link e Contatti Utili UniPD e Corso
 
-### *Indice*:<!-- omit in toc -->
+### *Indice*:
  - [🎓 Università e Corso](#-università-e-corso)
  - [📆 DIDATTICA](#-didattica)
  - [📲 Le App di UniPD](#-le-app-di-unipd)
