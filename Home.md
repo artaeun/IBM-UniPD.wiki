@@ -18,10 +18,10 @@ Questa guida è collegata ai [server Discord](https://github.com/artaeun/IBM-Uni
 
 ### Guide utili
 
-- [🌱 1° Anno - 👋 *Benvenute matricole!*](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/benvenutoMatricole.md)
+- [🌱 1° Anno - 👋 *Benvenute matricole!*](https://github.com/artaeun/IBM-UniPD/blob/master/Dati/Guide/benvenutoMatricole.md)
 - [🌱 1° Anno - 🎓 *Il Vademecum di UniPD*](https://www.spgi.unipd.it/didattica/guida-rapida-studenti): guida rapida per studentə UniPD.
 - [🌱 1° Anno - 📕 *La “Contro Guida” di "Studenti Per"*](http://controguida.udupadova.it/): consigli su come studiare, vivere a Padova, tempo libero, ecc. 
-- [🍂 3° Anno - *Curriculum, classi, piano di studi*](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/Curriculum_e_Classi.md)
+- [🍂 3° Anno - *Curriculum, classi, piano di studi*](https://github.com/artaeun/IBM-UniPD/blob/master/Dati/Guide/Curriculum_e_Classi.md)
 - [🍂 3° Anno - *Cose da sapere per laurearsi*](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=46): stesura della tesi, calcolo del voto finale, scadenze.
 - [🍂 3° Anno - *Come fare domanda di laurea*](https://www.unipd.it/laurearsi)
 - [🍂 3° Anno - *Presentazioni Lauree Magistrali*](https://www.dei.unipd.it/node/1653)
@@ -57,7 +57,7 @@ Questa guida è collegata ai [server Discord](https://github.com/artaeun/IBM-Uni
 - [📅 Calendario degli appelli](https://www.dei.unipd.it/esami): per vedere data, ora e aula degli appelli, per tutti gli anni di Ingegneria Biomedica.
 - [Calendario Accademico](https://www.unipd.it/calendario-scadenze): qui troverete anche le principali scadenze, le feste/sospensioni delle attività didattiche, date di inizio e fine sessioni d’esame, ecc.
 - [Orari Lezioni Unipd, date appelli d’esame](http://tiny.cc/orariUnipd)
-- [Appelli straordinari](https://github.com/artaeun/IBM-UniPD/blob/lavori_in_corso/Dati/Guide/appelliStraordinari.md)
+- [Appelli straordinari](https://github.com/artaeun/IBM-UniPD/blob/master/Dati/Guide/appelliStraordinari.md)
 - Sistema Bibliotecario di Ateneo (SBA):
   - [Elenco poli Bibliotecari](http://bibliotecadigitale.cab.unipd.it/biblioteche/elenco-delle-biblioteche)
 - [Elenco aule studio](https://agendastudentiunipd.easystaff.it/index.php?form-type=aulestudio&view=aulestudio&include=aulestudio&_lang=it&sede=all#)
