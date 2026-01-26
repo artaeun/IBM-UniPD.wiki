@@ -122,4 +122,4 @@ Questa guida è collegata ai [server Discord](https://github.com/artaeun/IBM-Uni
 
 ## 👩‍🎓 Lista rappresentanti Biomedica e Bioingegneria
 
-[Lista rappresentanti](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=57): per contattare, consiglio o una ricerca su Internet includendo la parola "UniPd" o usando "nome.cognome@studenti.unipd.it" o verificando tramite Community Whatsapp.
+Per contattare i vostri rappresentanti, trovate sia nominativi che indirizzi email instituzionali a questo [indirizzo](https://stem.elearning.unipd.it/mod/book/view.php?id=234&chapterid=57).
