@@ -19,7 +19,6 @@ Queste risorse possono fare la differenza: non esitare a usarle o a condividerle
   - [Assistenza sanitaria e psicologica gratuita per studentə](https://www.unipd.it/assistenza-sanitaria)
   - [Medici di base per i fuori sede e come averli](https://www.unipd.it/medico-base)
   - [SAP - Servizi aiuto psicologico](https://www.unipd.it/servizi-aiuto-psicologico)
-  - [Test HIV e MTS gratuiti e anonimi](https://www.tralaltro.it/salutemts/)
 
 ## 🎐 Inclusione e disabilità
   - [Pagina di riferimento del Sito di Ateneo](http://www.unipd.it/inclusione) 
