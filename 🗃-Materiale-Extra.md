@@ -11,7 +11,7 @@
 
 ## 🖥 Convenzioni software
 Esssendo iscrittə all'Università degli studi di Padova e possedendo un indirizzo e-mail di ateneo, si ha diritto ad una serie di convenzioni stipulate con vari servizi.  
-  - [Canva](https://elearning.unipd.it/dlm/course/view.php?id=1690&section=7): Unipd ha acquisito il software Canva for Campus, con il quale il personale, studentesse e studenti Unipd possono:
+  - [Canva](https://elearning.unipd.it/dlm/course/section.php?id=12472): Unipd ha acquisito il software Canva for Campus, con il quale il personale, studentesse e studenti Unipd possono:
     - creare progetti, compiti, documenti e presentazioni in modo semplice con la Visual Suite
     - lavorare insieme al proprio gruppo per portare a termine progetti collaborativi ovunque.
   - [LabVIEW, VeriStand e Multisim](https://asit.unipd.it/servizi/servizi-utenti-istituzionali/contratti-software-licenze/labview-multisim)
